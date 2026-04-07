@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Testes - Senac</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="calculator">
+        <div class="display">
+            <div id="previous-operation"></div>
+            <div id="current-operation">0</div>
+        </div>
+        <div class="buttons">
+            <button class="btn-clear" onclick="limpar()">AC</button>
+            <button onclick="deletar()">DEL</button>
+            <button class="btn-op" onclick="definirOperacao('/')">/</button>
+            <button onclick="inserirNumero('7')">7</button>
+            <button onclick="inserirNumero('8')">8</button>
+            <button onclick="inserirNumero('9')">9</button>
+            <button class="btn-op" onclick="definirOperacao('*')">x</button>
+            <button onclick="inserirNumero('4')">4</button>
+            <button onclick="inserirNumero('5')">5</button>
+            <button onclick="inserirNumero('6')">6</button>
+            <button class="btn-op" onclick="definirOperacao('-')">-</button>
+            <button onclick="inserirNumero('1')">1</button>
+            <button onclick="inserirNumero('2')">2</button>
+            <button onclick="inserirNumero('3')">3</button>
+            <button class="btn-op" onclick="definirOperacao('+')">+</button>
+            <button class="btn-zero" onclick="inserirNumero('0')">0</button>
+            <button onclick="inserirNumero('.')">.</button>
+            <button class="btn-equal" onclick="calcular()">=</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="tests/calculadora.test.js"></script>
+    <script src="tests/gherkin.test.js"></script>
+</body>
+</html>
